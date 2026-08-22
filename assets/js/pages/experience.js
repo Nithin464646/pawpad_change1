@@ -1,4 +1,3 @@
-
 const { useState: useStateE, useEffect: useEffectE, useRef: useRefE } = React;
 const EXPERIENCE_STEPS = [
   {
@@ -78,11 +77,12 @@ function StepJourney() {
           position: relative;
           transition: color var(--t-fast) var(--ease);
         }
-        .j-prog .j-prog-no { font-family: var(--f-display); font-size: 18px; }
-        .j-prog .j-prog-title { font-size: 14px; }
+        .j-prog .j-prog-no { font-family: var(--f-display); font-size: 27px; }
+        .j-prog .j-prog-title { font-size: 26px; }
+        .journey-side .eyebrow { font-size: 18px; letter-spacing: .18em; }
         .j-prog .j-prog-bar { display: none; }
         .j-prog.on { color: var(--ink); }
-        .j-prog.on .j-prog-no { color: var(--driftwood); font-size: 22px; }
+        .j-prog.on .j-prog-no { color: var(--driftwood); font-size: 31px; }
         .j-prog.done { color: color-mix(in oklab, var(--ink), transparent 50%); }
         .j-prog:hover { color: var(--ink); }
         .j-step {
@@ -109,7 +109,7 @@ function StepJourney() {
         }
         .j-step:nth-child(even) { direction: rtl; }
         .j-step:nth-child(even) > * { direction: ltr; }
-        .j-step-text p { margin-top: 18px; font-size: 17px; line-height: 1.7; max-width: 44ch; }
+        .j-step-text p { margin-top: 18px; font-size: 24px; line-height: 1.55; max-width: 44ch; }
         @media (max-width: 1000px) {
           .journey-grid { grid-template-columns: 1fr; }
           .journey-sticky { position: static; }
