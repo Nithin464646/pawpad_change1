@@ -68,6 +68,7 @@ function StepJourney() {
         .journey-grid { display: grid; grid-template-columns: 340px 1fr; gap: 56px; align-items: start; }
         .journey-side { position: relative; }
         .journey-sticky { position: sticky; top: 120px; }
+        .journey-side .h-1 { font-size: clamp(40px, 5vw, 70px); }
         .journey-progress { margin-top: 36px; display: flex; flex-direction: column; gap: 6px; }
         .j-prog {
           display: grid; grid-template-columns: 40px 1fr; gap: 12px;
